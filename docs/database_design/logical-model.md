@@ -7,14 +7,24 @@ data model of the Winery Addresses project.
 
 ## Entities
 
-- Winery
-- Address
-- Winery Address
+- winery
+- address
+- winery_address
+- postal_code
+- municipality
+- province
+- region
+- country
 
 ## Entity Relationship Diagram
 
 ```mermaid
 erDiagram
-    WINERY ||--o{ WINERY_ADDRESS : has
-    ADDRESS ||--o{ WINERY_ADDRESS : associated_with
+    winery ||--o{ winery_address : has
+    address ||--o{ winery_address : associated_with
+    postal_code ||--o{ address: has
+    municipality ||--o{ address: has
+    province ||--o{ municipality: has
+    region ||--o{ province: has
+    country ||--o{ region: has
 
