@@ -2,8 +2,7 @@
 
 ## Purpose
 
-This document describes the logical relational
-data model of the Winery Addresses project.
+This document describes the logical relational data model of the Italian Wineries project.
 
 ## Entities
 
