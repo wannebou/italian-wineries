@@ -91,7 +91,7 @@ erDiagram
     country {
         country_id BIGINT PK
         country_name VARCHAR(255)
-        country code VARCHAR(100)
+        country_code VARCHAR(100)
         created_at TIMESTAMP
         updated_at TIMESTAMP
     }
