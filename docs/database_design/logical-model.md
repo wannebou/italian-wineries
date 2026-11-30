@@ -23,8 +23,8 @@ erDiagram
     winery ||--o{ winery_address : has
     address ||--o{ winery_address : associated_with
     postal_code ||--o{ address: has
-    municipality ||--o{ address: has
-    province ||--o{ municipality: has
-    region ||--o{ province: has
-    country ||--o{ region: has
+    municipality ||--o{ address: is into
+    province ||--o{ municipality: is into
+    region ||--o{ province: is into
+    country ||--o{ region: is into
 
